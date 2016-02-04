@@ -4,7 +4,7 @@ Description
 
 Java tool to export db data into csv, json, xml or sql files.
 Oracle DB, MySQL DB, PostgreSQL DB, SQLite DB, Derby DB and HSQL DB are supported.
-Includes and uses JavaUtilities library (see wiki, https://sourceforge.net/projects/java-utilities-no-dependencies).
+Includes and uses JavaUtilities library (see wiki, https://github.com/hudeany/java-utilities-no-dependencies).
 This tool does NOT include the needed db drivers, but they only have to be downloaded and configured once.
 
 The needed drivers are not included in the jar or project.
