@@ -9,13 +9,13 @@ This tool does NOT include the needed db drivers, but they only have to be downl
 
 The needed drivers are not included in the jar or project.
 Those can be downloaded at following locations:
-*MySQL (mysql-connector-java-5.1.xx-bin.jar): https://dev.mysql.com/downloads/connector/j/
-*Oracle (ojdbc6.jar): http://www.oracle.com/technetwork/apps-tech/jdbc-112010-090769.html
+* MySQL (mysql-connector-java-5.1.xx-bin.jar): https://dev.mysql.com/downloads/connector/j/
+* Oracle (ojdbc6.jar): http://www.oracle.com/technetwork/apps-tech/jdbc-112010-090769.html
 (Oracle download needs registration)
-*PostgreSQL: https://jdbc.postgresql.org/download.html
-*Apache Derby: https://db.apache.org/derby/derby_downloads.html
-*SQLite: https://bitbucket.org/xerial/sqlite-jdbc/downloads
-*HSQL: http://hsqldb.org/download
+* PostgreSQL: https://jdbc.postgresql.org/download.html
+* Apache Derby: https://db.apache.org/derby/derby_downloads.html
+* SQLite: https://bitbucket.org/xerial/sqlite-jdbc/downloads
+* HSQL: http://hsqldb.org/download
 
 When using the DbCsvExport.jar for the first export, the console version asks for the driver location and stores it in %HOME%/.DbCsvExport.config file for later uses.
 In GUI mode the file %HOME%/.DbCsvExport.config is also created, but contains no data and must be edited manually once.
