@@ -40,3 +40,5 @@ Output to console is also available and also in a short mode, so you may see onl
 DB user password may be entered in console mode as a parameter or is asked interactively in console, so it doesn't appear in bash history.
 
 Console parameter -update checks the local version with latest available version on sourceforge.net and asks for download and installation. Same does the "Check Update" button in GUI.
+
+[Help Page](help_page)
