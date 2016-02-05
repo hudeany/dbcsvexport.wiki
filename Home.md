@@ -41,4 +41,6 @@ DB user password may be entered in console mode as a parameter or is asked inter
 
 Console parameter -update checks the local version with latest available version on github.com and asks for download and installation. Same does the "Check Update" button in GUI.
 
+GUI mode can store a bunch of preferences sets fro repeated exports in a convenient way.
+
 [Help Page](help_page)
