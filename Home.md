@@ -23,7 +23,7 @@ In GUI mode the file %HOME%/.DbCsvExport.config is also created, but contains no
 The application contains a JavaUtilities library, written and maintained by the same developer:
 https://github.com/hudeany/java-utilities-no-dependencies
 
-Export parameters allow to export a single SQL-select statement or a list (separated by blanks, comma or semicolon) of tables with wildcards '\*' and/or '?' and the '!'-operator to ignore some tables also with wildcards '*' and/or '?'.
+Export parameters allow to export a single SQL-select statement or a list (separated by blanks, comma or semicolon) of tables with wildcards '\*' and/or '?' and the '!'-operator to ignore some tables also with wildcards '\*' and/or '?'.
 For example: mytables_*_tbl,!mytables_not_this_tbl
 
 One file per select or table is created. Tables are sorted by their primary key if available. Any SQL-select statement is allowed, so also "SELECT CURRENT_TIMESTAMP FROM DUAL".
