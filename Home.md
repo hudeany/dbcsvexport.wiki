@@ -21,7 +21,7 @@ When using the DbCsvExport.jar for the first export, the console version asks fo
 In GUI mode the file %HOME%/.DbCsvExport.config is also created, but contains no data and must be edited manually once.
 
 The application contains a JavaUtilities library, written and maintained by the same developer:
-https://sourceforge.net/projects/java-utilities-no-dependencies
+https://github.com/hudeany/java-utilities-no-dependencies
 
 Export parameters allow to export a single SQL-select statement or a list (separated by blanks, comma or semicolon) of tables with wildcards '*' and/or '?' and the '!'-operator to ignore some tables also with wildcards '*' and/or '?'.
 For example: mytables_*_tbl,!mytables_not_this_tbl
@@ -39,6 +39,6 @@ Output to console is also available and also in a short mode, so you may see onl
 
 DB user password may be entered in console mode as a parameter or is asked interactively in console, so it doesn't appear in bash history.
 
-Console parameter -update checks the local version with latest available version on sourceforge.net and asks for download and installation. Same does the "Check Update" button in GUI.
+Console parameter -update checks the local version with latest available version on github.com and asks for download and installation. Same does the "Check Update" button in GUI.
 
 [Help Page](help_page)
