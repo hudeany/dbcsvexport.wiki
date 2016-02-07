@@ -7,6 +7,8 @@ Oracle DB, MySQL DB, PostgreSQL DB, SQLite DB, Derby DB and HSQL DB are supporte
 Includes and uses JavaUtilities library (see wiki, https://github.com/hudeany/java-utilities-no-dependencies).
 This tool does NOT include the needed db drivers, but they only have to be downloaded and configured once.
 
+This project is also available at Sourceforge: https://sourceforge.net/projects/dbcsvexport
+
 The needed drivers are not included in the jar or project.
 Those can be downloaded at following locations:
 * MySQL (mysql-connector-java-5.1.xx-bin.jar): https://dev.mysql.com/downloads/connector/j/
