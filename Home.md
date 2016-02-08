@@ -31,7 +31,7 @@ Those can be downloaded at following locations:
 * Oracle (ojdbc6.jar): http://www.oracle.com/technetwork/apps-tech/jdbc-112010-090769.html
 (Oracle download needs registration)
 * PostgreSQL: https://jdbc.postgresql.org/download.html
-* Firebird: http://www.firebirdsql.org/en/jdbc-driver (make sure to use the "...full...".jar, because of drivers J2EE dependencies)
+* Firebird: http://www.firebirdsql.org/en/jdbc-driver (make sure to use the "...full...".jar, because of this drivers J2EE dependencies)
 * Apache Derby: https://db.apache.org/derby/derby_downloads.html
 * SQLite: https://bitbucket.org/xerial/sqlite-jdbc/downloads
 * HSQL: http://hsqldb.org/download
