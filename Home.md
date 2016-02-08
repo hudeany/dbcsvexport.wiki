@@ -25,7 +25,7 @@ This tool does NOT include the needed db drivers, but they only have to be downl
 
 This project is also available at Sourceforge: https://sourceforge.net/projects/dbcsvexport
 
-The needed drivers are not included in the jar project.
+The needed drivers are not included in the jar-file or the project.
 Those can be downloaded at following locations:
 * MySQL (mysql-connector-java-5.1.xx-bin.jar): https://dev.mysql.com/downloads/connector/j/
 * Oracle (ojdbc6.jar): http://www.oracle.com/technetwork/apps-tech/jdbc-112010-090769.html
