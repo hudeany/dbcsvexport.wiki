@@ -4,7 +4,7 @@ Java DB CSV Export Help page
     Simple usage: java -jar DbCsvExport.jar dbtype hostname username dbname 'statement or list of tablepatterns' outputpath
 
     mandatory parameters
-    dbtype: mysql | oracle | postgresql | sqlite | derby | hsql
+    dbtype: mysql | oracle | postgresql | firebird | sqlite | derby | hsql
     hostname: with optional port, not needed for sqlite and derby
     username: username, not needed for sqlite and derby
     dbname: dbname, or filepath for sqlite db or derby db
