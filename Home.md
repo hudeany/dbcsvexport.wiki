@@ -1,6 +1,6 @@
-## Java DB CSV Export ##
+# Java DB CSV Export #
 
-# Features #
+## Features ##
 * Export any results of any select statement
 * Use a list of tablenames with wildcards to export a bunch of tables
 * Optional export in CSV, JSON, XML or SQL(Insert) format
@@ -16,7 +16,7 @@
 * GUI internationalisation(i18n) for english and german
 * Password secured preferences in GUI mode
 
-# Description #
+## Description ##
 
 Java tool to export db data into csv, json, xml or sql files.
 Oracle DB, MySQL DB, PostgreSQL DB, Firebird DB, SQLite DB, Derby DB and HSQL DB are supported.
