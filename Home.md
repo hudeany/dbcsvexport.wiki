@@ -37,7 +37,7 @@ Those can be downloaded at following locations:
 * HSQL: http://hsqldb.org/download
 
 When using the DbCsvExport.jar for the first export, the console version asks for the driver location and stores it in %HOME%/.DbCsvExport.config file for later uses.
-In GUI mode the file %HOME%/.DbCsvExport.config is also created, but contains no data and must be edited manually once.
+In GUI mode the file %HOME%/.DbCsvExport.config is also created, but contains no data. The driver location can be selected in GUI.
 
 The application contains a JavaUtilities library, written and maintained by the same developer:
 https://github.com/hudeany/java-utilities-no-dependencies
