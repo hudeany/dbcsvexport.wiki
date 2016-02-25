@@ -23,7 +23,8 @@ Oracle DB, MySQL DB, PostgreSQL DB, Firebird DB, SQLite DB, Derby DB and HSQL DB
 Includes and uses JavaUtilities library (see wiki, https://github.com/hudeany/java-utilities-no-dependencies).
 This tool does NOT include the needed db drivers, but they only have to be downloaded and configured once.
 
-See also DbCsvImport project: https://github.com/hudeany/dbcsvimport\\
+See also DbCsvImport project: https://github.com/hudeany/dbcsvimport
+
 This project is also available at Sourceforge: https://sourceforge.net/projects/dbcsvexport
 
 The needed drivers are not included in the jar-file or the project.
