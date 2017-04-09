@@ -2,7 +2,7 @@
 
 ## Features ##
 * Export any results of any select statement
-* Use a list of tablenames with wildcards to export a bunch of tables
+* Use a list of tablenames with wildcards (?,*) to export a bunch of tables
 * Optional export in CSV, JSON, XML or SQL(Insert) format
 * GUI and console mode
 * Use any export encoding
