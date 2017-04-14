@@ -41,9 +41,6 @@ Those can be downloaded at following locations:
 When using the DbCsvExport.jar for the first export, the console version asks for the driver location and stores it in %HOME%/.DbCsvExport.config file for later uses.
 In GUI mode the file %HOME%/.DbCsvExport.config is also created, but contains no data. The driver location can be selected in GUI.
 
-The application contains a JavaUtilities library, written and maintained by the same developer:
-https://github.com/hudeany/java-utilities-no-dependencies
-
 Export parameters allow to export a single SQL-select statement or a list (separated by blanks, comma or semicolon) of tables with wildcards '\*' and/or '?' and the '!'-operator to ignore some tables also with wildcards '\*' and/or '?'.
 For example: mytables_*_tbl,!mytables_not_this_tbl
 
